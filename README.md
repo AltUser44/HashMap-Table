@@ -23,16 +23,18 @@ The project includes:
 - **Remove bids** from the hash table  
 - **Display all loaded bids** in table form  
 
+# CS300 Hash Table Project
+
 ## 🗂️ File Structure
 
-── main.cpp
+├── main.cpp
 ├── HashTable.hpp
 ├── CSVparser.hpp
 ├── CSVparser.cpp
 ├── eBid_Monthly_Sales.csv
 ├── eBid_Monthly_Sales_Dec_2016.csv
-├── *.vcxproj (Visual Studio project files)
-├── x64/Debug (build artifacts — optional to ignore)
+├── *.vcxproj # Visual Studio project files
+├── x64/Debug # Build artifacts (optional to ignore)
 └── README.md
 
 
